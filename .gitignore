@@ -1,0 +1,12 @@
+/.lake
+/secret
+Scratch.lean
+AiScratch.lean
+
+.claude/settings.local.json
+*.zip
+*~
+*.sw[po]
+*.db
+Desktop.ini
+.DS_Store
